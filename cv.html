@@ -1,0 +1,253 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashutosh Kumar Gupta - CV</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            color: #222;
+            line-height: 1.5;
+        }
+
+        .cv {
+            width: 800px;
+            max-width: 95%;
+            margin: 25px auto;
+            background: white;
+            padding: 35px 45px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #222;
+            padding-bottom: 18px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .contact {
+            margin-top: 8px;
+            font-size: 13px;
+        }
+
+        section {
+            margin-bottom: 18px;
+        }
+
+        h2 {
+            font-size: 18px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #aaa;
+            padding-bottom: 4px;
+            margin-bottom: 8px;
+        }
+
+        .item {
+            margin-bottom: 10px;
+        }
+
+        .item h3 {
+            font-size: 15px;
+        }
+
+        .date {
+            float: right;
+            color: #666;
+            font-size: 13px;
+        }
+
+        ul {
+            padding-left: 20px;
+            font-size: 13px;
+        }
+
+        p {
+            font-size: 13px;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            font-size: 13px;
+        }
+
+        .skill {
+            background: #eee;
+            padding: 5px 8px;
+            border-radius: 3px;
+        }
+
+        @media (max-width: 600px) {
+            .cv {
+                padding: 25px 20px;
+            }
+
+            .date {
+                float: none;
+                display: block;
+            }
+
+            .skills {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .cv {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- HEADER -->
+    <header>
+        <h1>Ashutosh Kumar Gupta</h1>
+        <p>B.Tech Computer Science & Engineering Student</p>
+
+        <div class="contact">
+            Lucknow, Uttar Pradesh |
+            +91-XXXXXXXXXX |
+            your.email@gmail.com |
+            LinkedIn | GitHub
+        </div>
+    </header>
+
+    <!-- PROFILE -->
+    <section>
+        <h2>Profile</h2>
+        <p>
+            Motivated Computer Science and Engineering student with an interest
+            in software development, Python, SQL, data structures and
+            artificial intelligence. Interested in building practical projects
+            and developing strong problem-solving skills.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+        <h2>Education</h2>
+
+        <div class="item">
+            <h3>B.Tech – Computer Science & Engineering
+                <span class="date">2024 – Present</span>
+            </h3>
+            <p>Amity University Lucknow</p>
+        </div>
+
+        <div class="item">
+            <h3>Higher Secondary Education
+                <span class="date">Completed</span>
+            </h3>
+            <p>School Name | Percentage: 89%</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+        <h2>Projects</h2>
+
+        <div class="item">
+            <h3>Smart Expense Management System Using SQL</h3>
+            <ul>
+                <li>Designed a database system to record and manage daily expenses.</li>
+                <li>Used SQL queries for inserting, updating, deleting and retrieving data.</li>
+                <li>Applied database normalization and data integrity concepts.</li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <h3>Python Job Listings Scraper</h3>
+            <ul>
+                <li>Developed a Python-based project for collecting job listing information.</li>
+                <li>Worked with Python libraries and structured data processing.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">C/C++</div>
+            <div class="skill">SQL</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">Data Structures</div>
+            <div class="skill">DBMS</div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section>
+        <h2>Certifications / Training</h2>
+
+        <ul>
+            <li>Python Programming – Certification/Training Name</li>
+            <li>SQL & Database Management – Certification/Training Name</li>
+        </ul>
+    </section>
+
+    <!-- STRENGTHS -->
+    <section>
+        <h2>Strengths</h2>
+
+        <p>
+            Problem Solving • Quick Learning • Teamwork • Communication •
+            Adaptability
+        </p>
+    </section>
+
+    <!-- DECLARATION -->
+    <section>
+        <h2>Career Objective</h2>
+
+        <p>
+            To begin my career in the technology industry where I can apply
+            my programming knowledge, learn new technologies and contribute
+            to meaningful software projects.
+        </p>
+    </section>
+
+</div>
+
+</body>
+</html>
+```
